@@ -33,16 +33,35 @@
   ],
   "home": {
     "avatar": "assets/images/avatar-cropped.png",
+    "avatarLink": "https://www.lofigirl.com/generator",
     "intro": "Hello World!",
     "tags": [
       "Software Engineering",
       "Drums",
+      "Camping",
       "Hiking",
-      "Photography",
+      "Nature Photography",
       "Retro Gaming",
       "Graphic Novels",
       "Magic: The Gathering",
       "Reptiles"
+    ],
+    "links": [
+      {
+        "text": "Photoblog",
+        "icon": "assets/images/open-license/camera-svgrepo-com.svg",
+        "link": "https://hammockandhike.wordpress.com/"
+      },
+      {
+        "text": "Camps & Trails",
+        "icon": "assets/images/open-license/camping-tent-svgrepo-com.svg",
+        "link": "https://spasarok.github.io/parks/"
+      },
+      {
+        "text": "Boardgames",
+        "icon": "assets/images/open-license/dice-6-svgrepo-com.svg",
+        "link": "https://spasarok.github.io/boardgames/"
+      }
     ]
   },
   "resume": {
