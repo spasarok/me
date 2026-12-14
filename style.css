@@ -158,15 +158,43 @@ nav ul > li a:focus{
 .home .avatar-wrapper{
     text-align: center;
 }
+@media (min-width: 768px){
+    .home .home-intro{
+        display: flex;
+        align-items: center;
+    }
+    .home .home-intro section{
+        padding: 0;
+    }
+    .home .home-intro p{
+        margin: 0;
+    }
+}
 .home .avatar{
     border-radius: 50%;
     border: 5px solid #000;
     max-width: 200px;
 }
+.home .home-links{
+    margin-top: 40px;
+}
+.home .link-item{
+    margin-bottom: 12px;
+}
+@media (max-width: 767px){
+    .home .home-intro section{
+        text-align: center;
+    }
+    .home .home-links ul{
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
 .home .link-item a{
     display: inline-flex;
     align-items: center;
-    gap: 6px;
+    gap: 10px;
 }
 .home .link-item .icon{
     height: 1.5em;
